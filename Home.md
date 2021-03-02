@@ -1,10 +1,10 @@
 # Project Name: project R_AWS-Simple PhotoSite in Ruby on Rails deploying to AWS
-* ## [ Objective](https://github.com/manishkakarla/websys/wiki/_new)
+* ## [ Objective](https://github.com/manishkakarla/websys/wiki/Objective)
 * ## [ Demonstration of Application working -successfully deployed via Docker](https://github.com/manishkakarla/websys/wiki/Docker-Part) 
-* ## [ Discussion on anything that is not working](https://github.com/manishkakarla/websys/wiki/not-working)
+* ## [ Discussion on anything that is not working](https://github.com/manishkakarla/websys/wiki/not-working-scenario)
 * ## [ What happens when an instance stops running? What shall I do?](https://github.com/manishkakarla/websys/wiki/instance-stop-working)
-* ## [ Youtube Video](https://github.com/manishkakarla/websys/wiki/Home/youtube-urls) 
-* ## [ What happens when you reboot an instance? What can be done?](https://github.com/manishkakarla/websys/wiki/Home/_edit)
+* ## [ Youtube Video](https://github.com/manishkakarla/websys/wiki/youtube-urls) 
+* ## [ What happens when you reboot an instance? What can be done?](https://github.com/manishkakarla/websys/wiki/Instance-Reboot)
 
 ## 1) Objective
 In this project, we'll build a Ruby on Rails application that implements only a portion of a Photo Sharing site, such as the comments section, using data from an SQlite database.
